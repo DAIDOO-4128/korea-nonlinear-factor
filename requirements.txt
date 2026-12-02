@@ -1,0 +1,13 @@
+# Python 3.12 기준
+numpy
+pandas
+pyarrow==21.0.0        # 일부 윈도우 환경에서 최신판 DLL이 차단되어 고정
+scikit-learn
+xgboost>=3.0           # GPU(device="cuda") 사용
+captum                 # 신경망 직접 해석
+pykrx                  # KRX 수집 (로그인 필요)
+finance-datareader
+requests
+pillow
+# PyTorch는 GPU에 맞는 빌드를 따로 설치한다. 예 (CUDA 12.8):
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128

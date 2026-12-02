@@ -1,0 +1,22 @@
+# 계정·인증키 (절대 올리지 않는다)
+.env
+.env.example
+.env.*
+# 가상환경, 캐시
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# 원자료·가공 자료 (용량이 크고, 제공 기관의 재배포 조건을 확인해야 한다)
+data/
+*.parquet
+# 발표용으로 만든 이미지 원본
+results/gemini/
+results/gemini_photo/
+results/slide_figs/
+
+# MSCI 원문 캡처 (MSCI 저작물, 발표 인용용. 저장소에 올리지 않는다)
+results/msci_capture/
+
+# 발표 덱 원본 (아티팩트 전용 경로를 쓰므로 저장소에는 올리지 않는다)
+slides_src/
