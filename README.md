@@ -1,6 +1,6 @@
 # 한국형 풀 팩터모형과 ML 팩터: MSCI 「비선형 팩터 효과」 재현
 
-금융소학회 데이터분석팀 프로젝트. MSCI 리서치 블로그 「Transparency and Insights into Nonlinear Factor Effects
+INTEGRITY 데이터분석팀 프로젝트. MSCI 리서치 블로그 「Transparency and Insights into Nonlinear Factor Effects
 Through Market Regimes」(2026.3)의 절차를 공개 자료만으로 한국 시장(KOSPI·KOSDAQ)에 처음부터 다시 만들었다.
 
 절차는 다섯 단계다. 팩터모형 → 고유수익률 → 신경망(MLP) ML 팩터 → 랜덤포레스트 대리모형 → SHAP.
